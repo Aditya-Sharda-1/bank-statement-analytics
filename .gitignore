@@ -1,0 +1,51 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Private financial data
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.db
+*.sqlite
+*.sqlite3
+
+
+
+# Data directories
+data/raw/
+data/processed/
+exports/
+
+# Credentials and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Keep local financial exports and backups private
+*.tsv
+*.xlsm
+*.ofx
+*.qif
+*.parquet
+*.zip
+*.bak
